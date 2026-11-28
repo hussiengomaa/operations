@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لوحة التقرير التشغيلي | أبريل – نوفمبر 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7fb;--sf:#fff;--ink:#17233b;--mut:#78849a;--ln:#e8edf4;--navy:#14243e;--blue:#3978f6;--cyan:#20b8c8;--green:#19a779;--orange:#f0a43a;--red:#e45c68;--purple:#8870dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1420;--sf:#171f30;--ink:#eef1f8;--mut:#9aa4b8;--ln:#263047;--navy:#0a101b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1420;--sf:#171f30;--ink:#eef1f8;--mut:#9aa4b8;--ln:#263047;--navy:#0a101b;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;min-width:320px}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+.side{background:var(--navy);color:#fff;padding:24px 14px;position:sticky;top:0;height:100vh}
+.brand{padding:4px 8px 20px;border-bottom:1px solid #ffffff1c;margin-bottom:14px}.brand h2{font-size:15px;margin:0}.brand small{color:#9aabc4;font-size:11px}
+.nav button{width:100%;border:0;background:0;color:#b9c6d9;text-align:right;padding:11px 13px;border-radius:12px;cursor:pointer;margin:3px 0;font:600 13px Cairo,Tahoma}
+.nav button.on,.nav button:hover{background:#ffffff18;color:#fff}
+.main{padding:26px 30px 48px;max-width:1500px;width:100%;margin:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.top h1{font-size:24px;margin:0;font-weight:900}.eb{color:var(--blue);font-size:11px;font-weight:800}
+.chip{background:#eaf1ff;color:#326ce0;border-radius:30px;padding:7px 14px;font-size:11px;font-weight:800}
+.btn{border:1px solid var(--ln);background:var(--sf);color:var(--ink);padding:9px 14px;border-radius:10px;cursor:pointer;font:700 12px Cairo,Tahoma}.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
+.sec{display:none}.sec.on{display:block}
+.head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}.head h2{font-size:18px;margin:0;font-weight:900}.head p{font-size:11px;color:var(--mut);margin:3px 0 0}
+select,.search{border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:10px;padding:9px 12px;font:12px Cairo,Tahoma}
+.grid{display:grid;gap:15px;margin-bottom:16px}.k4{grid-template-columns:repeat(4,minmax(0,1fr))}.two{grid-template-columns:1.3fr 1fr}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:17px;min-width:0;overflow:hidden}
+.kt{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--mut);font-weight:700}
+.ki{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:15px}
+.kv{font-size:27px;font-weight:900;margin-top:8px}.kf{font-size:10px;color:var(--mut)}
+.blue{background:#eaf1ff;color:var(--blue)}.green{background:#e5f7f0;color:var(--green)}.orange{background:#fff3e2;color:var(--orange)}.red{background:#ffeaec;color:var(--red)}.purple{background:#f0edff;color:var(--purple)}.cyan{background:#e4f8fa;color:var(--cyan)}
+.ct{display:flex;justify-content:space-between;margin-bottom:12px}.ct h3{font-size:13px;margin:0;font-weight:900}.ct span{font-size:10px;color:var(--mut)}
+canvas{width:100%;height:230px;display:block}
+.lg{display:flex;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--mut);margin-top:6px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:5px}
+.br{display:grid;grid-template-columns:minmax(110px,190px) 1fr 82px;gap:9px;align-items:center;font-size:11px;margin:10px 0}
+.bn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mut)}.tr{height:9px;background:var(--ln);border-radius:20px;overflow:hidden}.fl{height:100%;border-radius:20px}.bv{text-align:left;font-weight:800;white-space:nowrap}
+.al{border-inline-start:5px solid var(--red);background:var(--bg);border-radius:10px;padding:11px 15px;margin-bottom:12px;font-size:12px;line-height:1.9}.al b{color:var(--red)}.sol{display:block}.sol b{color:var(--green)}
+.tw{overflow:auto;border:1px solid var(--ln);border-radius:12px;max-height:520px}
+table{border-collapse:collapse;width:100%;font-size:11px;min-width:560px}th{background:var(--bg);color:var(--mut);text-align:right;padding:11px 12px;position:sticky;top:0}td{padding:10px 12px;border-top:1px solid var(--ln);line-height:1.8}
+.pill{display:inline-block;padding:3px 9px;border-radius:30px;font-size:10px;font-weight:800;background:#edf2fb;color:#60718b}.pill.d{background:#e5f7f0;color:#168b67}.pill.w{background:#fff3e2;color:#bd7a19}
+.ml{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--ln);font-size:11px}.ml:last-child{border:0}.ml strong{font-size:13px}
+.note{font-size:10px;color:var(--mut);line-height:1.9;margin-top:10px}.wn{border:1px solid #f5dfb8;background:#fff9ed;color:#8b6529;border-radius:12px;padding:11px 14px;font-size:11px;line-height:1.9;margin:12px 0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .wn{background:#2a2315;border-color:#4a3a1a;color:#e6c88a}}
+@media(max-width:1000px){.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media(max-width:700px){.app{display:block}.side{height:auto;position:relative;padding:12px}.brand{padding-bottom:10px;margin-bottom:6px}.nav{display:flex;overflow-x:auto;gap:5px}.nav button{width:auto;white-space:nowrap;margin:0}.main{padding:16px 12px 30px}.top h1{font-size:20px}.br{grid-template-columns:1fr 82px}.br .tr{grid-column:1/-1;order:3}.kv{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side"><div class="brand"><h2>لوحة الأداء التشغيلي</h2><small>Operations Intelligence</small></div>
+<nav class="nav"><button class="on" data-p="overview">نظرة عامة</button><button data-p="cancellations">الإلغاءات</button><button data-p="returns">الاسترجاع والاستبدال</button><button data-p="maintenance">الصيانة</button><button data-p="data">تفاصيل البيانات</button></nav></aside>
+<main class="main">
+<header class="top"><div><div class="eb">لوحة التحكم / التقارير</div><h1 id="pt">نظرة عامة على الأداء</h1></div><div><span class="chip">أبريل – نوفمبر 2026</span> <button class="btn" onclick="window.print()">طباعة ↗</button></div></header>
+
+<section class="sec on" id="overview">
+<div class="head"><div><h2>ملخص الأداء</h2><p>الطلبات وحالات التنفيذ وما بعد البيع</p></div><select id="mf"><option value="all">كل الشهور</option></select></div>
+<div class="grid k4" id="kp"></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>الطلبات المسلّمة شهريًا</h3><span>عدد الطلبات</span></div><canvas id="c1"></canvas></div>
+<div class="card"><div class="ct"><h3>توزيع حالات الطلبات</h3><span>من إجمالي الطلبات</span></div><canvas id="c2"></canvas><div class="lg" id="l2"></div></div></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>الطلبات الجديدة (للمتابعة)</h3><span id="nc"></span></div><canvas id="c3"></canvas><p class="note" id="nn"></p></div>
+<div class="card"><div class="ct"><h3>أكثر أسباب الإلغاء</h3><span id="tc"></span></div><div id="tb"></div></div></div>
+</section>
+
+<section class="sec" id="cancellations">
+<div class="head"><div><h2>تحليل الإلغاءات</h2><p>الأسباب مجمعة في 10 فئات رئيسية</p></div><input class="search" id="cs" placeholder="ابحث في الأسباب..."></div>
+<div class="grid k4" id="ck"></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>ترتيب أسباب الإلغاء</h3><span>عدد الطلبات · النسبة من 71 طلبًا</span></div><div id="cb"></div></div>
+<div class="card"><div class="ct"><h3>أكبر سبب والمقترح</h3></div><div id="sl"></div></div></div>
+<div class="card"><div class="ct"><h3>سجل الإلغاء التفصيلي</h3><span id="cn"></span></div><div class="tw"><table><thead><tr><th>الشهر</th><th>رقم الطلب</th><th>السبب كما ورد</th><th>الفئة</th></tr></thead><tbody id="cr"></tbody></table></div>
+</section>
+
+<section class="sec" id="returns">
+<div class="head"><div><h2>الاسترجاع والاستبدال</h2><p>الأسباب كما وردت في السجلات</p></div></div>
+<div class="grid k4" id="rk"></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>الاسترجاع</h3><span>16 حالة</span></div><div class="tw"><table><thead><tr><th>رقم الطلب</th><th>السبب</th></tr></thead><tbody id="rr"></tbody></table></div></div>
+<div class="card"><div class="ct"><h3>الاستبدال</h3><span>6 حالات</span></div><div class="tw"><table><thead><tr><th>رقم الطلب</th><th>السبب</th></tr></thead><tbody id="er"></tbody></table></div></div></div>
+</section>
+
+<section class="sec" id="maintenance">
+<div class="head"><div><h2>متابعة الصيانة</h2><p>حالة إغلاق سجلات الفحص والإصلاح</p></div></div>
+<div class="grid k4" id="mk"></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>حالة أعمال الصيانة</h3><span>11 سجلًا</span></div><canvas id="c4"></canvas><div class="lg"><span><i class="dot" style="background:#19a779"></i>مكتملة</span><span><i class="dot" style="background:#f0a43a"></i>بانتظار البطارية</span></div></div>
+<div class="card"><div class="ct"><h3>ملاحظات</h3></div><div class="ml"><span>إجمالي السجلات</span><strong>11</strong></div><div class="ml"><span>مكتملة / تم إصلاحها</span><strong style="color:var(--green)">10</strong></div><div class="ml"><span>بانتظار استبدال البطارية</span><strong style="color:var(--orange)">1</strong></div><div class="ml"><span>نسبة الإكمال</span><strong>90.9%</strong></div></div></div>
+<div class="card"><div class="ct"><h3>تفاصيل الصيانة</h3></div><div class="tw"><table><thead><tr><th>الوصف</th><th>المشكلة / الإجراء</th><th>الحالة</th></tr></thead><tbody id="mr"></tbody></table></div></div>
+</section>
+
+<section class="sec" id="data">
+<div class="head"><div><h2>تفاصيل البيانات</h2><p>أبريل إلى نوفمبر 2026</p></div><button class="btn p" onclick="csv()">تنزيل CSV</button></div>
+<div class="grid two"><div class="card"><div class="ct"><h3>الملخص الشهري</h3></div><div class="tw"><table><thead id="mh"></thead><tbody id="mb"></tbody></table></div></div>
+<div class="card"><div class="ct"><h3>تحقق الأرقام</h3></div>
+<div class="ml"><span>إجمالي الطلبات</span><strong>401</strong></div><div class="ml"><span>تم التوصيل / لم يتم</span><strong>236 / 165</strong></div>
+<div class="ml"><span>الـ165 = جديد + ملغي + مسترجع + مستبدل + قيد الشحن</span><strong>62+74+16+6+7</strong></div>
+<div class="ml"><span>الإلغاء: طلبات / كراسي</span><strong>71 / 74</strong></div><div class="ml"><span>الاسترجاع / الاستبدال / الصيانة</span><strong>16 / 6 / 11</strong></div>
+</section>
+</main></div>
+<script>
+const MO=["أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر"],
+F=["عدد الطلبات","تم التوصيل","لم يتم التوصيل","جديد للمتابعة","تم الإلغاء","مسترجع","مستبدل","جاهز لشركة الشحن","جاري التوصيل"],
+MD=[[29,14,15,3,7,5,0,0,0],[19,12,7,2,4,1,0,0,0],[54,38,16,6,9,0,1,0,0],[71,34,37,11,21,4,1,0,0],[65,33,32,13,13,3,3,0,0],[60,42,18,10,7,1,0,0,0],[49,32,17,8,7,2,0,0,0],[54,31,23,9,6,0,1,2,5]],
+G=[["تأخر الشحنة أو عدم توفرها","اتفاق مستوى خدمة (SLA) مع شركة الشحن، وتأكيد توفر الشحنة قبل قبول الطلب، وتنبيه العميل استباقيًا عند أي تأخر."],
+["كرسي من مصدر آخر (مجاني / مستشفى / هدية / متبرع)","اتصال تأكيد خلال 24 ساعة من الطلب وتسريع الطلبات العاجلة."],
+["شراء من مكان آخر (سعر أقل أو مزايا أفضل)","مراجعة السعر والمزايا مقابل المنافسين وإبراز مميزات الكرسي قبل التأكيد."],
+["رفض الأهل أو صاحب القرار","مكالمة تأكيد مع المستفيد أو صاحب القرار قبل تجهيز الشحنة."],
+["الوزن والمقاس والمواصفات","توضيح الوزن والأبعاد ونوع العجلات بالصور والمواصفات قبل التأكيد."],
+["السعر والدفع","توضيح السعر وشروط الدفع كتابيًا وإتاحة دفع جزئي أو تقسيط."],
+["التجربة قبل الدفع","إتاحة تجربة في المعرض أو عند التسليم بالاتفاق مع شركة الشحن."],
+["الشحن (رفض الاستلام / إلغاء عبر الشحن / التغطية)","اتصال تأكيد قبل خروج المندوب ومتابعة أسباب رفض الاستلام."],
+["عدم الحاجة أو ظروف خاصة","تأكيد الحاجة وموعدها قبل الشحن."],
+["سبب غير محدد","جعل سبب الإلغاء حقلًا إلزاميًا في النظام."]],
+C=[[0,11,"لم تعد بحاجة إلى الكرسي لأنها حصلت على واحد آخر مجاني",1],[0,13,"وزن الكرسي",4],[0,16,"شراء كرسي آخر",2],[0,21,"لم يذكر سبب الإلغاء",9],[0,3,"العميل لا يحتاج إلى المنتج",8],[0,39,"الأهل لم يوافقوا على الطلب",3],[0,4,"حصلت على كرسي مجاني",1],
+[1,42,"رفض الأب استلام الكرسي",3],[1,30,"تعذر الاستلام من المخزن وشركة الشحن لا توصل للمنطقة",7],[1,38,"المستفيد توفي",8],[1,71,"اعتراض على تجربة المنتج والدفع قبل الموافقة",6],
+[2,92,"لم يناسب السفر بالطائرة",4],[2,112,"مقاس الكرسي صغير وغير مناسب",4],[2,117,"الحج ولن يعود إلى الإمارات",8],[2,31,"عدم تأكيد الدفع عند الاستلام بعد محاولات التواصل",5],[2,41,"العميل طلب الإلغاء دون ذكر سبب",9],[2,97,"شركة الشحن تواصلت معه وألغى ورفض الاستلام",7],[2,109,"الأولاد اشتروا لها كرسيًا",1],[2,110,"حصل على كرسي بسعر أقل",2],[2,121,"والدته رفضت",3],
+[3,173,"العميلة لا تريد الكرسي",8],[3,152,"لم توفر المبلغ",5],[3,160,"طلبت إلغاء الطلب من شركة الشحن",7],[3,189,"كان يريد منتجًا آخر",4],[3,195,"ليست بحاجة إليه الآن",8],[3,151,"رفض استلام الكرسي من المندوب",7],[3,154,"تم الشراء من مكان آخر",2],[3,183,"اشترى من مكان آخر بسبب تأخر الشحنة",0],[3,184,"تأخر التوصيل واشترت من مكان آخر",0],[3,193,"استلمت كرسيًا من المستشفى",1],[3,118,"وجد كرسيًا أخف وزنًا وأقل سعرًا",2,2],[3,187,"لم يتأكد توفر الشحنة قبل موعد سفرها",0],[3,192,"لم يذكر سبب الإلغاء",9],[3,134,"الشخص الذي اشترى لها لا تريده",3],[3,185,"طلب من موقع آخر",2],[3,178,"المستشفى وفرت كرسيًا",1],[3,191,"تأخر الشحنة واشترى من مكان آخر",0],[3,204,"يرغب في تجربة المنتج",6],[3,94,"والدته لا تريده",3],[3,125,"الكرسي أثقل مما تم إبلاغه",4],
+[4,215,"وجد منتجًا بمميزات أفضل على أمازون",2],[4,222,"ظروف خارجة عن إرادتها",8],[4,226,"تأخير الطلب",0,2],[4,231,"تأخر التسليم وحصل عليه من مكان آخر",0],[4,257,"تأخر شركة الشحن وعدم الإرسال في الموعد المحدد",0],[4,201,"لم تتوفر الشحنة في موعد سفر العميلة",0],[4,237,"المتبرع طلب إلغاء الطلب الأول لتجنب إرسال كرسيين",1],[4,235,"العميل مسافر ولم يتم التوصيل قبل السفر",0],[4,228,"تأخر وصول الطلب وحصل عليه هدية",0],[4,209,"تأخر وصول الشحنة والعميل مستعجل",0],[4,240,"طلبت توصيل كرسيين بشرط أن يعجبها الكرسي الأول",6,2],
+[5,279,"تسكن بعيدًا وأرادت تجربة الكرسي عند التسليم قبل الدفع، وBoxit لا توفر هذا الخيار",6],[5,230,"طلبت من Boxit إلغاء الطلب",7],[5,301,"اشترت كرسيًا من مكان آخر",2],[5,270,"اشترى شقيقها كرسيًا من مكان آخر",2],[5,283,"رفضت دفع المبلغ كاملًا لـBoxit وأرادت دفع 2000 درهم فقط",5],
+[6,357,"طلبت من مكان آخر",2],[6,372,"رفض استلام الكرسي بسبب العجلات الخلفية الهوائية",4],[6,330,"الزوج غير موافق على الاستلام",3],[6,334,"رفض الاستلام من شركة الشحن",7],[6,340,"السعر مرتفع",5],[6,369,"رفض الكرسي بسبب وزنه",4],[6,377,"مقاس الكرسي غير مناسب",4],
+[7,412,"الوالدة اشترت الكرسي الشهر الماضي",1],[7,419,"وصلها الكرسي كهدية",1],[7,403,"وجدت كرسيًا أرخص ورفضت الاستلام",2],[7,413,"غير مناسب لها ورفضت دفع مصاريف الشحن",4],[7,391,"رفضت دفع المبلغ كاملًا وطلبت دفع 2000 فقط",5],[7,437,"طلب الإلغاء من شركة الشحن",7],
+[-1,"—","تفاصيل الطلب وسبب الإلغاء غير متاحة في البيانات",9],[-1,"—","تفاصيل الطلب وسبب الإلغاء غير متاحة في البيانات",9]],
+RT=[[7,"قلق العميل بسبب فاتورة ناقصة الضمان وعدم وجود كتالوج"],[20,"رفض الاستلام ووصف المنتج بالرديء، مع اعتراضات على البطارية والشحن"],[23,"لم يستجب لشركة الشحن وقال إنه استلم من مكان آخر"],[24,"فتح الكرتون وفحص المنتج ثم رفض الاستلام"],[27,"لا يستجيب لشركة الشحن وتم الاسترجاع"],[28,"رفض الشحنة ويريد بطاقة ضمان من شركة مقرها دبي"],[132,"الكرسي صغير بالنسبة لحجم العميلة وتريد مقاسًا أكبر"],[133,"الوالدة لم يعجبها الكرسي ولا يعجبها التيار الهوائي"],[164,"وزن الكرسي غير مناسب"],[174,"مقاس الكرسي كبير عليها"],[233,"الجارجر مكسور، مع اختلاف التوقعات بشأن التركيب والمعاينة قبل الدفع"],[239,"الكرسي غير مناسب ولا يناسب السيارة"],[251,"بريد الإمارات رفض شحن الكرسي إلى تونس"],[267,"العجلات الأمامية صلبة والخلفية هواء"],[379,"رفض الاستبدال وطلب الاسترجاع؛ لا يوجد عطل، وخصم 250 درهمًا"],[382,"الكرسي لم يناسب والدة العميل"]],
+EX=[[254,"يد الكرسي مكسورة"],[90,"الإطار الخلفي يفقد الهواء بعد تعبئته"],[165,"جهاز التحكم لا يعمل إلا عند توصيله بالكهرباء"],[232,"مشكلة في بطارية الكرسي؛ نفدت بعد أقل من ساعة"],[417,"الشاحن مكسور"],[205,"عطل في الكابل المتصل بجهاز التحكم"]],
+MT=[["تم فحص ومعاينة جميع الأجزاء المتوفرة","فحص/معاينة",1],["تم فحص ومعاينة جميع الأجزاء المتوفرة","فحص/معاينة",1],["تم فحص ومعاينة جميع الأجزاء المتوفرة","فحص/معاينة",1],["الكرسي يعمل بشكل جيد. الشاحن الاحتياطي والبطارية ومفاتيح Allen مفقودة","ملحقات مفقودة مع سلامة التشغيل",1],["فحص وصيانة مسند الظهر، وشد السوستة والبراغي","مسند الظهر/سوستة/براغي",1],["لحام كابل توصيل البطارية","كابل البطارية",1],["حل مشكلة تسرب الهواء من العجلة","تسرب هواء الإطار",1],["البطارية لا تقبل الشحن وتحتاج إلى الاستبدال","البطارية لا تقبل الشحن",0],["استبدال الإطارات الأمامية","الإطارات الأمامية",1],["إصلاح عطل في الكابل المتصل بالبطارية","كابل البطارية",1],["تركيب القطع المكسورة بالشاحن ولصقها","الشاحن",1]];
+const $=id=>document.getElementById(id),sm=(ix,f)=>ix.reduce((a,i)=>a+MD[i][f],0),P=(a,b)=>b?(a/b*100).toFixed(1)+"%":"—",ALL=[0,1,2,3,4,5,6,7],COL=['#3978f6','#f0a43a','#20b8c8','#8870dc','#19a779','#e45c68','#8a9ab3','#6366f1','#14b8a6','#f97316'];
+const kpi=(l,v,s,i,c)=>`<div class="card"><div class="kt">${l}<span class="ki ${c}">${i}</span></div><div class="kv">${v}</div><div class="kf">${s}</div></div>`;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function cv(id){const c=$(id),w=c.clientWidth||420,h=c.clientHeight||230,d=devicePixelRatio||1;c.width=w*d;c.height=h*d;const x=c.getContext('2d');x.scale(d,d);x.clearRect(0,0,w,h);return[x,w,h]}
+function drawBar(id,lab,val,clr){const[x,w,h]=cv(id),mx=Math.max(...val,1),pl=12,t=14,b=30,cw=w-24,ch=h-t-b,sl=cw/lab.length,bw=Math.min(28,sl*.55);x.font="11px Cairo,Tahoma";x.textAlign='center';
+for(let i=0;i<4;i++){const y=t+ch*i/3;x.strokeStyle=css('--ln');x.beginPath();x.moveTo(pl,y);x.lineTo(w-pl,y);x.stroke()}
+val.forEach((v,i)=>{const bh=v/mx*(ch-12),X=pl+sl*i+(sl-bw)/2,Y=t+ch-bh;x.fillStyle=clr;x.beginPath();x.roundRect(X,Y,bw,Math.max(bh,1),5);x.fill();x.fillStyle=css('--mut');x.fillText(v,X+bw/2,Y-5);x.fillText(lab[i],X+bw/2,h-9)})}
+function drawDonut(id,val,cols,center,lbl){const[x,w,h]=cv(id),T=val.reduce((a,b)=>a+b,0),cx=w/2,cy=h/2,r=Math.min(w*.3,h*.42),n=r*.64;let s=-Math.PI/2;
+val.forEach((v,i)=>{if(!v)return;const e=s+v/T*Math.PI*2;x.beginPath();x.arc(cx,cy,r,s,e);x.arc(cx,cy,n,e,s,true);x.closePath();x.fillStyle=cols[i];x.fill();s=e});
+x.textAlign='center';x.fillStyle=css('--ink');x.font='900 24px Cairo';x.fillText(T,cx,cy+4);x.fillStyle=css('--mut');x.font='11px Cairo';x.fillText(lbl,cx,cy+22)}
+function bars(id,en,tot){$(id).innerHTML=en.map(([n,v],i)=>`<div class="br"><span class="bn" title="${n}">${n}</span><div class="tr"><div class="fl" style="width:${v/en[0][1]*100}%;background:${COL[i%10]}"></div></div><span class="bv">${v} · ${P(v,tot)}</span></div>`).join('')}
+function gcount(rows){const m={};rows.forEach(r=>m[r[3]]=(m[r[3]]||0)+1);return Object.entries(m).map(([g,n])=>[+g,n]).sort((a,b)=>b[1]-a[1])}
+function renderOverview(){const v=$('mf').value,ix=v==='all'?ALL:[+v],O=sm(ix,0),D=sm(ix,1),N=sm(ix,3),Cn=sm(ix,4),Rt=sm(ix,5),Rp=sm(ix,6),Sh=sm(ix,7)+sm(ix,8);
+$('kp').innerHTML=[kpi('إجمالي الطلبات',O,'الفترة المحددة','▦','blue'),kpi('تم التوصيل',D,P(D,O)+' من الطلبات','✓','green'),kpi('لم يتم التوصيل',sm(ix,2),P(sm(ix,2),O)+' من الطلبات','◷','purple'),kpi('جديد للمتابعة',N,P(N,O)+' من الطلبات','✦','cyan'),kpi('تم الإلغاء',Cn,P(Cn,O)+' من الطلبات','↘','red'),kpi('مسترجع',Rt,P(Rt,D)+' من المسلّم','↩','orange'),kpi('مستبدل',Rp,P(Rp,D)+' من المسلّم','⇄','blue'),kpi('قيد الشحن',Sh,'جاهز + جاري التوصيل','➜','green')].join('');
+drawBar('c1',ix.map(i=>MO[i]),ix.map(i=>MD[i][1]),'#3978f6');
+const sv=[D,Cn,Rt,Rp,N,sm(ix,8),sm(ix,7)],sl=['تم التوصيل','إلغاء','استرجاع','استبدال','جديد للمتابعة','جاري التوصيل','جاهز للشحن'];
+drawDonut('c2',sv,COL,O,'طلب');$('l2').innerHTML=sl.map((l,i)=>`<span><i class="dot" style="background:${COL[i]}"></i>${l}: ${sv[i]}</span>`).join('');
+drawBar('c3',ix.map(i=>MO[i]),ix.map(i=>MD[i][3]),'#20b8c8');$('nc').textContent=N+' طلب · '+P(N,O);
+const rows=C.filter(r=>v==='all'||r[0]===+v),gc=gcount(rows);$('tc').textContent=rows.length+' طلب إلغاء';bars('tb',gc.slice(0,6).map(([g,n])=>[G[g][0],n]),rows.length)}
+function renderCancel(q=''){const gc=gcount(C),n=C.length,t=gc[0];
+$('ck').innerHTML=[kpi('إجمالي الإلغاءات','74',P(74,401)+' من 401 طلب','↘','red'),kpi('طلبات الإلغاء المفصلة',n,'بإجمالي 74 كرسيًا','▤','blue'),kpi('أكبر سبب',G[t[0]][0].split(' (')[0],t[1]+' طلبات · '+P(t[1],n),'★','orange'),kpi('بلا سبب محدد',5,P(5,n)+' من الطلبات','?','purple')].join('');
+bars('cb',gc.map(([g,k])=>[G[g][0],k]),n);
+$('sl').innerHTML=`<div class="al"><b>أكبر سبب:</b> ${G[t[0]][0]} — ${t[1]} طلبًا (${P(t[1],n)})<span class="sol"><b>المقترح:</b> ${G[t[0]][1]}</span></div>`+gc.slice(1,5).map(([g,k])=>`<div class="ml" style="display:block"><strong>${G[g][0]} (${P(k,n)})</strong><div class="note">${G[g][1]}</div></div>`).join('');
+const rs=C.filter(r=>(MO[r[0]]||'غير محدد').includes(q)||String(r[1]).includes(q)||r[2].includes(q)||G[r[3]][0].includes(q));
+$('cn').textContent=rs.length+' من '+n;$('cr').innerHTML=rs.map(r=>`<tr><td>${MO[r[0]]||'غير محدد'}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="pill">${G[r[3]][0].split(' (')[0]}</span></td></tr>`).join('')}
+function renderReturns(){$('rk').innerHTML=[kpi('الاسترجاع',16,P(16,236)+' من المسلّم (236)','↩','orange'),kpi('الاستبدال',6,P(6,236)+' من المسلّم','⇄','blue'),kpi('الإجمالي',22,P(22,236)+' من المسلّم','▣','purple'),kpi('أسباب موثقة',22,'كل حالة بنصها الأصلي','✓','green')].join('');
+$('rr').innerHTML=RT.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');$('er').innerHTML=EX.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}
+function renderMaint(){$('mk').innerHTML=[kpi('سجلات الصيانة',11,'كل السجلات','⚙','blue'),kpi('مكتملة',10,P(10,11),'✓','green'),kpi('بانتظار البطارية',1,P(1,11),'◷','orange'),kpi('% من المسلّم (تقدير)',P(11,236),'إذا المبيعات = 236','↗','purple')].join('');
+drawDonut('c4',[10,1],['#19a779','#f0a43a'],11,'سجل');
+$('mr').innerHTML=MT.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td><span class="pill ${r[2]?'d':'w'}">${r[2]?'مكتملة':'بانتظار استبدال البطارية'}</span></td></tr>`).join('')}
+function renderData(){$('mh').innerHTML='<tr><th>الشهر</th>'+F.map(f=>`<th>${f}</th>`).join('')+'</tr>';
+$('mb').innerHTML=MD.map((r,i)=>`<tr><td>${MO[i]}</td>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')+`<tr><td><b>الإجمالي</b></td>${F.map((f,j)=>`<td><b>${sm(ALL,j)}</b></td>`).join('')}</tr>`}
+function csv(){const rows=[['الشهر',...F],...MD.map((r,i)=>[MO[i],...r])],t='\uFEFF'+rows.map(r=>r.join(',')).join('\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download='monthly_operations.csv';a.click()}
+const RN={overview:renderOverview,maintenance:renderMaint},TT={overview:'نظرة عامة على الأداء',cancellations:'تحليل الإلغاءات',returns:'الاسترجاع والاستبدال',maintenance:'متابعة الصيانة',data:'تفاصيل البيانات'};
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.nav button,.sec').forEach(x=>x.classList.remove('on'));b.classList.add('on');$(b.dataset.p).classList.add('on');$('pt').textContent=TT[b.dataset.p];RN[b.dataset.p]&&RN[b.dataset.p]();scrollTo(0,0)});
+MO.forEach((m,i)=>{const o=document.createElement('option');o.value=i;o.textContent=m;$('mf').appendChild(o)});
+$('mf').onchange=renderOverview;$('cs').oninput=e=>renderCancel(e.target.value);
+renderOverview();renderCancel();renderReturns();renderMaint();renderData();
+addEventListener('resize',()=>{const a=document.querySelector('.sec.on').id;RN[a]&&RN[a]()});
+</script>
+</body>
+</html>
